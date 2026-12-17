@@ -1,19 +1,37 @@
-👋 Hi there! I'm Jaasiel Silas
-🔍 Aspiring Software Developer | Intern | Lifelong Learner
+# Hi, I'm Jaasiel Silas 👋
 
-I'm currently gaining hands-on experience through internships and personal projects. Passionate about solving real-world problems with code and exploring new technologies.
+**BSCS Student | Full-Stack Developer | AI & Automation**
 
-🔧 Technologies & Tools:
+I'm a computer science student interested in building practical software, backend systems and AI-powered applications.
 
-Languages: Python, C++, HTML
-Frameworks: React, Django, Boost
-Tools: Git, Docker, VS Code
+I enjoy working on projects that combine software engineering, automation and machine learning, from developing full-stack platforms to experimenting with AI-agent workflows.
 
-💼 Current Focus:
+### What I'm working with
 
-).Building projects in web development and data analysis
-).Learning about DevOps practices
-)>Contributing to open-source whenever possible
+- **Languages:** Python, JavaScript, TypeScript, C++, SQL
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** Node.js, Express, FastAPI
+- **Databases:** PostgreSQL, MongoDB, MySQL, SQLite
+- **AI & Automation:** LLM APIs, AI agents, workflow automation
+- **Tools:** Git, Docker, Linux, Postman
 
-📫 Let's connect:
-LinkedIn | Email jaasielsaroya5@gmail.com
+### Featured Projects
+
+**Public Lantern** — A live news publishing platform with backend APIs, editorial workflows and content management.
+
+https://publiclantern.live
+
+**TaskWeave** — A local-first desktop automation prototype exploring workflow capture, AI planning and agent orchestration.
+
+**Edge-IIoTset Research** — Reproducible machine-learning experiments comparing compact decision trees and neural networks for intrusion detection.
+
+https://github.com/SealWave/EdgeIIoTset_Reproducibility_v1.0_code
+
+**UltraSwarm** — A multi-agent system for e-commerce research and marketing automation.
+
+https://github.com/SealWave/UltraSwarm
+
+### Connect
+
+- Portfolio: https://webwithjaasiel.netlify.app
+- LinkedIn: https://www.linkedin.com/in/jaasiel-silas-saroya/
